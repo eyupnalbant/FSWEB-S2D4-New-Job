@@ -13,7 +13,7 @@ function bilgisayarinHazirMi() {
     node_version: 'v24.21.0',
 
     // Demo projesini forlayıp, clonelayıp çözdükten sonra commit atıp pushladıktan sonra repo url'ini girmek.
-    demo_project_url: 'https://github.com/eyupnalbant/FSWEB-S2G4-Javascript-tekrar',
+    demo_project_url: 'https://github.com/eyupnalbant/FSWeb-S2G4-JavaScript-tekrar',
   }
   return checklist;
 }
