@@ -13,8 +13,8 @@ function bilgisayarinHazirMi() {
     node_version: 'v24.21.0',
 
     // Demo projesini forlayıp, clonelayıp çözdükten sonra commit atıp pushladıktan sonra repo url'ini girmek.
-    demo_project_url: 'https://github.com/eyupnalbant/FSWEB-S2D4-New-Job',
-  };
+    demo_project_url: 'https://github.com/eyupnalbant/FSWEB-SGD4-Javascript-tekrar',
+  }
   return checklist;
 }
 
