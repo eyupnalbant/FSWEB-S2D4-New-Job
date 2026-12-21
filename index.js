@@ -4,17 +4,17 @@ function bilgisayarinHazirMi() {
     github: 'https://github.com/eyupnalbant',
 
     // İşletim sisteminiz ["mac", "windows", "linux"]'tan biri: örn. "computer: 'mac'"
-    computer: '',
+    computer: 'mac',
 
     // Vscode'unuzn versiyon numarası: örn. "vscode_version: '1.84.2'"
-    vscode_version: 'mac',
+    vscode_version: '1.124.2',
 
     // Node versiyon numarası: örn. "node_version: 'v16.13.0'"
     node_version: 'v24.21.0',
 
     // Demo projesini forlayıp, clonelayıp çözdükten sonra commit atıp pushladıktan sonra repo url'ini girmek.
-    demo_project_url: '',
-
+    demo_project_url: 'https://github.com/eyupnalbant/FSWEB-S2D4-New-Job',
+  };
   return checklist;
 }
 
